@@ -63,6 +63,17 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Service (one line, read from _data/cv.yml -> Academic Service) -->
+    {% assign service = site.data.cv.cv.sections['Academic Service'] %}
+    {% if service %}
+      <h2 class="section-heading">Service</h2>
+      {% for sv in service %}
+        <p class="service-line">
+          <strong>Reviewer</strong>: {{ sv.details | split: '.' | first | replace: ', ', ' · ' }}
+        </p>
+      {% endfor %}
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">
@@ -78,8 +89,8 @@ layout: default
 
     <!-- Visitor Flow -->
     <h2 class="section-heading">Visitor Flow</h2>
-    <div style="text-align: center; margin-top: 1rem; max-width: 400px; margin-left: auto; margin-right: auto;">
-      <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=P75QEoZmAfQdk7sjFPiHao8ejT9Vg2Lkv49hlFz8P_Y&cl=ffffff&w=a"></script>
+    <div class="visitor-globe">
+      <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=P75QEoZmAfQdk7sjFPiHao8ejT9Vg2Lkv49hlFz8P_Y"></script>
     </div>
   </article>
 </div>
