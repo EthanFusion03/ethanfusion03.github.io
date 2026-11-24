@@ -13,3 +13,6 @@
 "CoRL WS":
   url: https://www.corl.org/
   color: "#0f766e"
+
+"Preprint":
+  color: "#6c757d"

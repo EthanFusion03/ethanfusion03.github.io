@@ -101,6 +101,10 @@ cv:
           - name: PDF
             url: https://openreview.net/pdf?id=OudVNLUXDo
         summary: 'Cheng Yang, **Xiangjun Fu**, Jiatao Gu.'
+      - title: "WAIT: When to Advance in In-Context Imitation of Long Tasks"
+        date: "2026"
+        publisher: "Preprint"
+        summary: 'Cheng Yang, **Xiangjun Fu**, Mutian Tong, Yuchen Zhou, Jiayuan Mao, Jiatao Gu.'
       - title: "Larger Hausdorff Dimension in Scanning Pattern Facilitates Mamba-Based Methods in Low-Light Image Enhancement"
         date: "2025"
         url: https://arxiv.org/abs/2510.26001
