@@ -18,7 +18,7 @@ cv:
     - network: GitHub
       username: EthanFusion03
 
-  coursework: "Statistical NLP, Deep Learning, Deep Generative Modeling, Computer Vision, Reinforcement Learning, Recommender Systems & Web Mining, Machine Learning, Discrete Mathematics & Graph Theory, Probability & Statistics"
+  research_interest: "How foundation models represent and use context to reason, plan, and act, from language to the physical world."
 
   # Rendered by _layouts/cv_profile.liquid (the /cv/ page).
   # `logo` is a file in assets/img/; `dates` is shown verbatim under the logo.
@@ -32,7 +32,7 @@ cv:
         location: Philadelphia, PA
         dates: Aug 2025 – May 2027
         highlights:
-          - "GPA: 3.95 / 4.0"
+          - "Cumulative GPA: 3.95 / 4.0"
       - institution: University of California, San Diego
         url: https://ucsd.edu/
         logo: ucsd-seal.png
@@ -41,7 +41,7 @@ cv:
         location: San Diego, CA
         dates: Sep 2021 – Jun 2025
         highlights:
-          - "GPA: 3.9 / 4.0 · Provost Honors"
+          - "Cumulative GPA: 3.9 / 4.0 · Provost Honors"
 
     Experience:
       - company: GMLR Lab, University of Pennsylvania
@@ -50,10 +50,11 @@ cv:
         dates: Aug 2025 – Present
         advisors: "Advised by [Prof. Jiatao Gu](https://jiataogu.me/)."
         highlights:
-          - "Co-led Latent Reasoning with Normalizing Flows (co-first author), embedding an autoregressive normalizing flow in the causal stream of Qwen3-8B for continuous latent chain-of-thought reasoning with exact, tractable likelihoods."
+          - "Led Latent Reasoning with Normalizing Flows (NF-CoT), embedding an autoregressive normalizing flow in the causal stream of Qwen3-8B for continuous latent chain-of-thought reasoning with exact, tractable likelihoods."
           - "Fine-tuned an LLM-based VAE to compress explicit reasoning trajectories into structured latents, then trained prompt-conditioned flows with a unified flow + cross-entropy objective on 732K code-reasoning samples (8×B200, FSDP)."
-          - "Leveraged step-wise latent log-likelihoods for density-based trajectory reranking and reinforcement learning over continuous reasoning paths; extended evaluation to math reasoning (AIME, MATH500, OlympiadBench)."
-          - "Co-developed Decoupled Reading, enabling demonstration-conditioned robot manipulation policies to follow longer skill compositions than those seen in training."
+          - "Leveraged step-wise latent log-likelihoods for density-based reranking and RL over continuous reasoning paths; NF-CoT raises Qwen3-8B-Base's average pass@1 on five code benchmarks from **55.8 to 69.1**, beating LaDiR by 7.5 points at 1.9× its inference speed, and transfers to math (AIME, MATH500, OlympiadBench)."
+          - "Co-first author on WAIT (joint with Prof. Jiayuan Mao's group): completion-aware attention gating keeps demo-conditioned policies from reading ahead, so models trained on 1–2-step tasks generalize to longer, unseen chains."
+          - "Owned the full real-robot pipeline on an AgileX PiPER arm (task design, teleoperated data collection, policy training, evaluation); WAIT reached **56.3% / 43.8%** success on 3- / 4-step tasks vs. 31.3% / 12.5% for a state-of-the-art VLA baseline."
       - company: McAuley Lab, UC San Diego
         logo: ucsd-seal.png
         position: Undergraduate Researcher
@@ -61,36 +62,37 @@ cv:
         advisors: "Advised by [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) and [Dr. Yupeng Hou](https://yupenghou.com/)."
         highlights:
           - "Co-first author on a large-scale benchmark evaluating LLMs as semantic encoders across retrieval and recommendation tasks."
-          - "Built a [public Amazon dataset](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) with 2M+ training and 250K+ testing instances spanning collaborative filtering, sequential recommendation, and product search."
-          - "Evaluated embeddings from SimCSE, E5-Mistral-7B, Qwen-7B, Gemini, and OpenAI models, analyzing their effectiveness across recommendation and retrieval settings."
+          - "Built [BLaIR-Bench](https://github.com/hyp1231/BLaIR-Bench), the open-source benchmark toolkit unifying sequential recommendation, collaborative filtering, and product search over 9 datasets, with plug-and-play local and API encoders."
+          - "Evaluated embeddings from SimCSE, E5-Mistral-7B, Qwen-7B, Gemini, and OpenAI models, finding that encoder rankings correlate weakly with MTEB, so general embedding leaderboards are unreliable guides for recommendation."
       - company: Shang Data Lab, UC San Diego
         logo: ucsd-seal.png
         position: Undergraduate Researcher
         dates: Sep 2023 – Jun 2024
         advisors: "Advised by [Prof. Jingbo Shang](https://shangjingbo1226.github.io/) and PhD candidate [Letian Peng](https://komeijiforce.github.io/)."
         highlights:
-          - "Developed a weakly supervised text classification framework using KL-divergence alignment between token-level representations and class-prompt distributions, improving AG News accuracy from 78% to 93%."
-          - "Implemented and evaluated the framework in PyTorch across BERT, RoBERTa, and Gemma on AG News and Rotten Tomatoes."
+          - "Developed a weakly supervised text classification framework using KL-divergence alignment between token representations and class-prompt distributions, improving AG News accuracy from **78% to 93%**; evaluated on BERT, RoBERTa, and Gemma."
 
     Publications:
       - title: "Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders"
         date: "2026"
         url: https://arxiv.org/abs/2403.03952
-        publisher: "ACL 2026 Main Conference (Oral)"
+        publisher: "ACL 2026 (Oral)"
         links:
           - name: arXiv
             url: https://arxiv.org/abs/2403.03952
+          - name: Dataset
+            url: https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
           - name: Code
             url: https://github.com/hyp1231/BLaIR-Bench
         summary: 'Yupeng Hou†, Jiacheng Li†, **Xiangjun Fu**†, Zhankui He, An Yan, Xiusi Chen, Julian McAuley.'
       - title: "Latent Reasoning with Normalizing Flows"
         date: "2026"
         url: https://arxiv.org/abs/2606.06447
-        publisher: "Under review at ICLR 2027 · COLM 2026 Workshop on Efficient Reasoning"
+        publisher: "COLM 2026 Workshop on Efficient Reasoning; also under review at ICLR 2027"
         links:
           - name: arXiv
             url: https://arxiv.org/abs/2606.06447
-          - name: Demo
+          - name: Project Page
             url: https://nf-cot.vercel.app
         summary: '**Xiangjun Fu**†, Guancheng Tu†, Suhao Yu, Yao Tang, Haoqiang Kang, Lianhui Qin, Yizhe Zhang, Jiatao Gu.'
       - title: "Decoupled Reading: Letting Demonstration-Conditioned Policies Follow Longer Compositions"
@@ -122,14 +124,18 @@ cv:
 
     Academic Service:
       - label: Conference Reviewing
-        details: "EMNLP 2026, NeurIPS 2026, ICLR 2027, COLM 2027."
+        details: "NeurIPS 2026, ICLR 2027, EMNLP 2026 (ARR), COLM 2027."
 
     Skills:
       - name: Programming
         keywords: "Python, C/C++, Java, SQL, Bash"
-      - name: ML & NLP
-        keywords: "PyTorch, Hugging Face Transformers, LLM fine-tuning (LoRA, full fine-tuning), normalizing flows, flow matching/diffusion, VAEs, embedding models (BERT, RoBERTa, Mistral, Qwen), OpenAI / Gemini / Claude APIs"
-      - name: Libraries & Tools
-        keywords: "NumPy, Pandas, Matplotlib, Jupyter, Git, Vim, gdb, SLURM / HPC clusters, conda"
+      - name: ML Frameworks
+        keywords: "PyTorch, Hugging Face Transformers, vLLM, LoRA / full fine-tuning"
+      - name: Methods
+        keywords: "Normalizing flows, diffusion / flow matching, VAEs, RL post-training (GRPO), embedding models"
+      - name: Systems
+        keywords: "FSDP multi-GPU training (8×B200), SLURM / HPC clusters, Git"
+      - name: Robotics
+        keywords: "AgileX PiPER teleoperation, real-robot evaluation"
       - name: Languages
         keywords: "English and Mandarin (fluent); Cantonese and Spanish (conversational)"

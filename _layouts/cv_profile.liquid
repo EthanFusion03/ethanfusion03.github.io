@@ -59,6 +59,13 @@ layout: default
       </section>
     {% endif %}
 
+    {% if cv.research_interest %}
+      <section class="cvp-section" id="research-interest">
+        <h2 class="cvp-heading">Research Interest</h2>
+        <p class="cvp-card__text">{{ cv.research_interest }}</p>
+      </section>
+    {% endif %}
+
     {% if sections.Experience %}
       <section class="cvp-section" id="experience">
         <h2 class="cvp-heading">Research Experience</h2>
