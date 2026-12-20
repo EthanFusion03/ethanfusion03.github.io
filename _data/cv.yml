@@ -18,7 +18,7 @@ cv:
     - network: GitHub
       username: EthanFusion03
 
-  research_interest: "How foundation models represent and use context to reason, plan, and act, from language to the physical world."
+  research_interest: "Building foundation models that reason and act reliably across digital and physical environments."
 
   # Rendered by _layouts/cv_profile.liquid (the /cv/ page).
   # `logo` is a file in assets/img/; `dates` is shown verbatim under the logo.
@@ -41,7 +41,7 @@ cv:
         location: San Diego, CA
         dates: Sep 2021 – Jun 2025
         highlights:
-          - "Cumulative GPA: 3.9 / 4.0 · Provost Honors"
+          - "Cumulative GPA: 3.9 / 4.0 · Cum Laude · Provost Honors"
 
     Experience:
       - company: GMLR Lab, University of Pennsylvania
@@ -91,7 +91,7 @@ cv:
             url: https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
           - name: Code
             url: https://github.com/hyp1231/BLaIR-Bench
-        summary: 'Yupeng Hou†, Jiacheng Li†, **Xiangjun Fu**†, Zhankui He, An Yan, Xiusi Chen, Julian McAuley.'
+        summary: 'Yupeng Hou\*, Jiacheng Li\*, **Xiangjun Fu**\*, Zhankui He, An Yan, Xiusi Chen, Julian McAuley.'
       - title: "Latent Reasoning with Normalizing Flows"
         date: "2026"
         url: https://arxiv.org/abs/2606.06447
@@ -101,7 +101,7 @@ cv:
             url: https://arxiv.org/abs/2606.06447
           - name: Project Page
             url: https://nf-cot.vercel.app
-        summary: '**Xiangjun Fu**†, Guancheng Tu†, Suhao Yu, Yao Tang, Haoqiang Kang, Lianhui Qin, Yizhe Zhang, Jiatao Gu.'
+        summary: '**Xiangjun Fu**\*, Guancheng Tu\*, Suhao Yu, Yao Tang, Haoqiang Kang, Lianhui Qin, Yizhe Zhang, Jiatao Gu.'
       - title: "Decoupled Reading: Letting Demonstration-Conditioned Policies Follow Longer Compositions"
         date: "2026"
         url: https://openreview.net/pdf?id=OudVNLUXDo
@@ -113,7 +113,7 @@ cv:
       - title: "WAIT: When to Advance in In-Context Imitation of Long Tasks"
         date: "2026"
         publisher: "Preprint"
-        summary: 'Cheng Yang†, **Xiangjun Fu**†, Mutian Tong, Yuchen Zhou, Jiayuan Mao, Jiatao Gu.'
+        summary: 'Cheng Yang\*, **Xiangjun Fu**\*, Mutian Tong, Yuchen Zhou, Jiayuan Mao, Jiatao Gu.'
       - title: "Larger Hausdorff Dimension in Scanning Pattern Facilitates Mamba-Based Methods in Low-Light Image Enhancement"
         date: "2025"
         url: https://arxiv.org/abs/2510.26001
