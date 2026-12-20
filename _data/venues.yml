@@ -6,6 +6,10 @@
   url: https://arxiv.org/
   color: "#b31b1b"
 
+"ICLR":
+  url: https://iclr.cc/
+  color: "#b45309"
+
 "COLM WS":
   url: https://colmweb.org/
   color: "#6f42c1"

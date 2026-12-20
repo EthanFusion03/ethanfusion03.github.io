@@ -50,10 +50,17 @@ cv:
         dates: Aug 2025 – Present
         advisors: "Advised by [Prof. Jiatao Gu](https://jiataogu.me/)."
         highlights:
-          - "Led Latent Reasoning with Normalizing Flows (NF-CoT), embedding an autoregressive normalizing flow in the causal stream of Qwen3-8B for continuous latent chain-of-thought reasoning with exact, tractable likelihoods."
+          - "Led Latent Reasoning with Normalizing Flows (NF-CoT, ICLR 2027), embedding an autoregressive normalizing flow in the causal stream of Qwen3-8B for continuous latent chain-of-thought reasoning with exact, tractable likelihoods."
           - "Fine-tuned an LLM-based VAE to compress explicit reasoning trajectories into structured latents, then trained prompt-conditioned flows with a unified flow + cross-entropy objective on 732K code-reasoning samples (8×B200, FSDP)."
-          - "Leveraged step-wise latent log-likelihoods for density-based reranking and RL over continuous reasoning paths; NF-CoT raises Qwen3-8B-Base's average pass@1 on five code benchmarks from **55.8 to 69.1**, beating LaDiR by 7.5 points at 1.9× its inference speed, and transfers to math (AIME, MATH500, OlympiadBench)."
-          - "Co-first author on WAIT (joint with Prof. Jiayuan Mao's group): completion-aware attention gating keeps demo-conditioned policies from reading ahead, so models trained on 1–2-step tasks generalize to longer, unseen chains."
+          - "Leveraged step-wise latent log-likelihoods for density-based reranking and RL over continuous reasoning paths; NF-CoT raises Qwen3-8B-Base's average pass@1 on five code benchmarks from **55.8 to 69.1** (**74.9** with latent RL), beating LaDiR by 7.5 points at 1.9× its inference speed, and transfers to math (AIME, MATH500, OlympiadBench)."
+          - "Also co-first author of WAIT (with Lab One, below) and coauthor of Decoupled Reading (CoRL 2026 workshop), on demonstration-conditioned robot policies that generalize to longer task compositions."
+      - company: Lab One, University of Pennsylvania
+        logo: penn-shield.png
+        position: Graduate Researcher
+        dates: Oct 2026 – Present
+        advisors: "Advised by [Prof. Jiayuan Mao](https://jiayuanm.com/)."
+        highlights:
+          - "Co-first author on WAIT: completion-aware attention gating keeps demo-conditioned policies from reading ahead; trained only on 1–2-step tasks, WAIT raises success on unseen 3- / 4-step LIBERO-Gen chains from 46.5% / 22.5% to **75.2% / 57.1%** over a LoRA baseline."
           - "Owned the full real-robot pipeline on an AgileX PiPER arm (task design, teleoperated data collection, policy training, evaluation); WAIT reached **56.3% / 43.8%** success on 3- / 4-step tasks vs. 31.3% / 12.5% for a state-of-the-art VLA baseline."
       - company: McAuley Lab, UC San Diego
         logo: ucsd-seal.png
@@ -88,7 +95,7 @@ cv:
       - title: "Latent Reasoning with Normalizing Flows"
         date: "2026"
         url: https://arxiv.org/abs/2606.06447
-        publisher: "COLM 2026 Workshop on Efficient Reasoning; also under review at ICLR 2027"
+        publisher: "ICLR 2027; also presented at the COLM 2026 Workshop on Efficient Reasoning"
         links:
           - name: arXiv
             url: https://arxiv.org/abs/2606.06447
@@ -110,11 +117,11 @@ cv:
       - title: "Larger Hausdorff Dimension in Scanning Pattern Facilitates Mamba-Based Methods in Low-Light Image Enhancement"
         date: "2025"
         url: https://arxiv.org/abs/2510.26001
-        publisher: "Under review"
+        publisher: "Preprint"
         links:
           - name: arXiv
             url: https://arxiv.org/abs/2510.26001
-        summary: 'Xinhua Wang, **Xiangjun Fu**, Caibo Feng, Chunxiao Liu.'
+        summary: 'Xinhua Wang, Caibo Feng, **Xiangjun Fu**, Chunxiao Liu.'
 
     Teaching:
       - position: Supplemental Instruction Leader — Physics & Calculus
@@ -124,7 +131,7 @@ cv:
 
     Academic Service:
       - label: Conference Reviewing
-        details: "NeurIPS 2026, ICLR 2027, EMNLP 2026 (ARR), COLM 2027."
+        details: "EMNLP 2026 (ARR), NeurIPS 2026, ICLR 2027, COLM 2026."
 
     Skills:
       - name: Programming
