@@ -9,7 +9,7 @@ last_name: Fu
 contact_note: >
   Feel free to reach out via email!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Xiangjun (Ethan) Fu's academic portfolio. MCIS student at UPenn interested in Multimodal Large Language Models.
+  Xiangjun (Ethan) Fu's academic portfolio. MCIS student at UPenn building safer and more efficient digital and embodied agents.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
