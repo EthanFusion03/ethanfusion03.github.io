@@ -28,7 +28,7 @@ latest_posts:
 
 I am a master's student in Computer and Information Science (CIS) at the University of Pennsylvania, advised by [Prof. Jiatao Gu](https://jiataogu.me/). Before Penn, I earned my B.S. in Mathematics–Computer Science at UC San Diego, where I worked with [Dr. Yupeng Hou](https://yupenghou.com/) and [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/), and earlier with PhD candidate [Letian Peng](https://komeijiforce.github.io/) and [Prof. Jingbo Shang](https://shangjingbo1226.github.io/).
 
-I'm broadly interested in **learning better representations for multimodal models and embodied agents**, especially for reasoning and planning. My past research spans Recommender Systems, Latent Reasoning, Vision Understanding, and Robot Learning.
+I'm broadly interested in building **safer and more efficient digital and embodied agents**, especially for reasoning and planning. My past research spans [Recommender Systems](https://arxiv.org/abs/2403.03952), [Latent Reasoning](https://arxiv.org/abs/2606.06447), [Computer Vision](https://arxiv.org/abs/2510.26001), and [Robot Learning](https://openreview.net/pdf?id=OudVNLUXDo).
 
 Outside of research, you'll find me on a soccer field ⚽, a pickleball court 🥒, or trying out any new activities!
 
