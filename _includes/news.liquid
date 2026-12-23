@@ -4,7 +4,7 @@
     <div
       class="table-responsive"
       {% if include.limit and page.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+        style="max-height: 60vw; margin-bottom: 1rem"
       {% endif %}
     >
       <table class="table table-sm table-borderless">
@@ -28,6 +28,23 @@
         {% endfor %}
       </table>
     </div>
+    {% if include.limit and page.announcements.scrollable and news_size > 3 %}
+      <!-- Size the scroll box to show exactly the three latest items; the rest scroll -->
+      <script>
+        (function () {
+          const box = document.currentScript.previousElementSibling;
+          const fit = function () {
+            const rows = box.querySelectorAll('tr');
+            if (rows.length <= 3) return;
+            const height = rows[2].getBoundingClientRect().bottom - box.getBoundingClientRect().top + box.scrollTop;
+            box.style.maxHeight = Math.ceil(height) + 'px';
+          };
+          fit();
+          window.addEventListener('load', fit);
+          window.addEventListener('resize', fit);
+        })();
+      </script>
+    {% endif %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}
