@@ -157,3 +157,24 @@ blockquote {
     }
   }
 }
+
+// Homepage bio and news links: text-colored with a blue underline, blue on hover
+
+.news td {
+  font-weight: 400;
+}
+
+.about-bio a,
+.news td a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--global-link-underline-color);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: var(--global-theme-color);
+    text-decoration-color: var(--global-theme-color);
+    text-decoration-thickness: 2px;
+  }
+}

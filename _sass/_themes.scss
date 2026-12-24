@@ -12,6 +12,7 @@
   --global-text-color-light: #{v.$grey-color};
   --global-theme-color: #{v.$link-blue-color};
   --global-hover-color: #{v.$link-blue-color};
+  --global-link-underline-color: #93b4f5;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-dark};
   --global-footer-text-color: #{v.$grey-color-light};
@@ -82,6 +83,7 @@ html[data-theme="dark"] {
   --global-text-color-light: #{v.$grey-color};
   --global-theme-color: #{v.$cyan-color};
   --global-hover-color: #{v.$cyan-color};
+  --global-link-underline-color: #{v.$cyan-color};
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #{v.$grey-color-light};
   --global-footer-text-color: #{v.$grey-color-dark};
